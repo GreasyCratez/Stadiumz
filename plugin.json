@@ -1,0 +1,28 @@
+{
+  "name": "Stadiumz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Stdz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "STADIUMZ",
+  "knobs": [
+    { "parameter": 3, "label": "Input" },
+    { "parameter": 2, "label": "Mode" },
+    { "parameter": 15, "label": "Mix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 1, "label": "FX" },
+    { "parameter": 4, "label": "Sustain" },
+    { "parameter": 12, "label": "Echo" }
+  ],
+  "file32": "VST/stadiumz-arm32.so",
+  "file64": "VST/stadiumz-arm64.so",
+  "description": "The '80s belt-clip headphone amp, rebuilt from its patent: a sustain compressor that holds every note up, an LED distortion behind a mid band-pass, a speaker filter with the 500 Hz hump, then the wide stereo doubler and a six-tap chamber echo. Four modes (Dist, Edge, Cln 1, Cln 2), plus Sustain, Treble, Cab, Gate, doubler and echo controls of our own and a circuit-bent BENT page.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}

@@ -1,0 +1,10 @@
+build/
+dist/
+release/
+skins/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
+docs/DESIGN.md

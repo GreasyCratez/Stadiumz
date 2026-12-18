@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "stadiumz",
+  "kind": "effect",
+  "style": "distortion",
+  "family": "Drive",
+  "tags": [
+    "amp-sim",
+    "compressor",
+    "overdrive",
+    "chorus",
+    "bbd",
+    "chamber",
+    "guitar",
+    "circuit-bent"
+  ],
+  "clap": [
+    "audio-effect",
+    "distortion",
+    "compressor",
+    "chorus",
+    "stereo"
+  ],
+  "vst3": "Fx|Distortion|Guitar"
+}
