@@ -1,5 +1,7 @@
 # Stadiumz
 
+![Stadiumz](docs/screenshots/stadiumz.png)
+
 **GreasyCratez** · effect for Akai MPC standalones (and the MPC desktop software) · version 0.1.0 · MIT
 
 The '80s belt-clip headphone amp, rebuilt from its own 1986 patent: a sustain compressor that holds
